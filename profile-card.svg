@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="498" viewBox="0 0 680 498">
+  <style>
+    text { font-family: "Cascadia Code", "Fira Code", "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 13.5px; }
+    .title { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 12px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="678" height="496" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+  <path d="M 1 11 A 10 10 0 0 1 11 1 H 669 A 10 10 0 0 1 679 11 V 34 H 1 Z" fill="#161b22"/>
+  <line x1="1" y1="34" x2="679" y2="34" stroke="#30363d" stroke-width="1"/>
+  <circle cx="20" cy="17.5" r="5.5" fill="#f7768e"/>
+  <circle cx="38" cy="17.5" r="5.5" fill="#e0af68"/>
+  <circle cx="56" cy="17.5" r="5.5" fill="#9ece6a"/>
+  <text class="title" x="340" y="22" text-anchor="middle" fill="#8b949e">luigi@verderio — zsh</text>
+  <text x="28" y="64" xml:space="preserve"><tspan fill="#9ece6a">➜ </tspan><tspan fill="#7dcfff">~ </tspan><tspan fill="#8b949e">neofetch --profile luigi</tspan></text>
+  <text x="28" y="84" xml:space="preserve"><tspan fill="#414868"> </tspan></text>
+  <text x="28" y="104" xml:space="preserve"><tspan fill="#7dcfff">luigi</tspan><tspan fill="#c0caf5">@</tspan><tspan fill="#bb9af7">verderio</tspan><tspan fill="#414868"> ---------------------------------------------------------</tspan></text>
+  <text x="28" y="124" xml:space="preserve"><tspan fill="#414868">. </tspan><tspan fill="#e0af68">Host: </tspan><tspan fill="#414868">.......................... </tspan><tspan fill="#7aa2f7">Insper · B.S. Computer Science (2026)</tspan></text>
+  <text x="28" y="144" xml:space="preserve"><tspan fill="#414868">. </tspan><tspan fill="#e0af68">Uptime: </tspan><tspan fill="#414868">................................... </tspan><tspan fill="#7aa2f7">20 years, 0 months, 3 days</tspan></text>
+  <text x="28" y="164" xml:space="preserve"><tspan fill="#414868">. </tspan><tspan fill="#e0af68">Kernel: </tspan><tspan fill="#414868">.................. </tspan><tspan fill="#7aa2f7">PIBIC-Tech Researcher · InsperSEC Blue Team</tspan></text>
+  <text x="28" y="184" xml:space="preserve"><tspan fill="#414868">. </tspan><tspan fill="#e0af68">Focus: </tspan><tspan fill="#414868">....................... </tspan><tspan fill="#7dcfff">Cybersecurity, Data Science, AI Tooling</tspan></text>
+  <text x="28" y="204" xml:space="preserve"><tspan fill="#414868">. </tspan><tspan fill="#e0af68">IDE: </tspan><tspan fill="#414868">................................. </tspan><tspan fill="#7aa2f7">VS Code, Antigravity, Linux CLI</tspan></text>
+  <text x="28" y="224" xml:space="preserve"><tspan fill="#414868">.</tspan></text>
+  <text x="28" y="244" xml:space="preserve"><tspan fill="#414868">. </tspan><tspan fill="#e0af68">Languages.Code: </tspan><tspan fill="#414868">.................... </tspan><tspan fill="#7aa2f7">Python, C++, JavaScript, SQL, PHP</tspan></text>
+  <text x="28" y="264" xml:space="preserve"><tspan fill="#414868">. </tspan><tspan fill="#e0af68">Tools.Infra: </tspan><tspan fill="#414868">................ </tspan><tspan fill="#7aa2f7">FastAPI, React, CMake, Linux, PostgreSQL</tspan></text>
+  <text x="28" y="284" xml:space="preserve"><tspan fill="#414868">. </tspan><tspan fill="#e0af68">Languages.Human: </tspan><tspan fill="#414868">................... </tspan><tspan fill="#7aa2f7">Portuguese (Native), English (B2)</tspan></text>
+  <text x="28" y="304" xml:space="preserve"><tspan fill="#414868">.</tspan></text>
+  <text x="28" y="324" xml:space="preserve"><tspan fill="#414868">. </tspan><tspan fill="#e0af68">Interests: </tspan><tspan fill="#414868">................. </tspan><tspan fill="#9ece6a">Security Tooling, ML Clustering, Startups</tspan></text>
+  <text x="28" y="344" xml:space="preserve"><tspan fill="#414868">.</tspan></text>
+  <text x="28" y="364" xml:space="preserve"><tspan fill="#c0caf5">- Contact </tspan><tspan fill="#414868">--------------------------------------------------------------</tspan></text>
+  <text x="28" y="384" xml:space="preserve"><tspan fill="#414868">. </tspan><tspan fill="#e0af68">Email: </tspan><tspan fill="#414868">..................................... </tspan><tspan fill="#7aa2f7">luigiverderio@hotmail.com</tspan></text>
+  <text x="28" y="404" xml:space="preserve"><tspan fill="#414868">. </tspan><tspan fill="#e0af68">LinkedIn: </tspan><tspan fill="#414868">.............................. </tspan><tspan fill="#7aa2f7">linkedin.com/in/luigiverderio</tspan></text>
+  <text x="28" y="424" xml:space="preserve"><tspan fill="#414868">. </tspan><tspan fill="#e0af68">GitHub: </tspan><tspan fill="#414868">..................................... </tspan><tspan fill="#7aa2f7">github.com/Luigiverderio</tspan></text>
+  <text x="28" y="444" xml:space="preserve"><tspan fill="#414868">.</tspan></text>
+  <rect x="28" y="472" width="26" height="11" rx="1.5" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+  <rect x="54" y="472" width="26" height="11" rx="1.5" fill="#f7768e"/>
+  <rect x="80" y="472" width="26" height="11" rx="1.5" fill="#9ece6a"/>
+  <rect x="106" y="472" width="26" height="11" rx="1.5" fill="#e0af68"/>
+  <rect x="132" y="472" width="26" height="11" rx="1.5" fill="#7aa2f7"/>
+  <rect x="158" y="472" width="26" height="11" rx="1.5" fill="#bb9af7"/>
+  <rect x="184" y="472" width="26" height="11" rx="1.5" fill="#7dcfff"/>
+  <rect x="210" y="472" width="26" height="11" rx="1.5" fill="#c0caf5"/>
+</svg>

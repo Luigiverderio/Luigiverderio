@@ -1,0 +1,36 @@
+name: Update Profile Card
+
+on:
+  schedule:
+    - cron: "5 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Regenerate profile SVG
+        run: python generate_card.py
+
+      - name: Commit and push if changed
+        run: |
+          if git diff --quiet profile-card.svg; then
+            echo "No changes to profile-card.svg"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile-card.svg
+          git commit -m "Update profile card uptime"
+          git push
